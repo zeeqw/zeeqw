@@ -1,18 +1,18 @@
 ![Views Counter](https://komarev.com/ghpvc/?username=zeeqw&color=gray&style=for-the-badge)
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1000&color=808080&center=true&vCenter=true&width=320&lines=Warui%2C+Itadori." alt="Typing SVG" />
-  </a>
-</h1>
-
-  <img src="https://i.pinimg.com/originals/d7/5a/c4/d75ac45a36cde073d6f23cad2ce8b38c.gif"/>
-</p>
-
 <p align="center">
   <a href="https://zeeqw.atabook.org/" target="_blank">
     <img src="https://img.shields.io/badge/Sign%20my-Atabook-black?style=for-the-badge" alt="Atabook Guestbook" />
   </a>
 </p>
+
+  <img src="https://i.pinimg.com/originals/d7/5a/c4/d75ac45a36cde073d6f23cad2ce8b38c.gif"/>
+</p>
+
+<h1 align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1000&color=808080&center=true&vCenter=true&width=320&lines=Warui%2C+Itadori." alt="Typing SVG" />
+  </a>
+</h1>
 
 <h2 align="center">| 𝑴𝒆𝒈𝒖𝒎𝒊 #𝟏 𝒈𝒍𝒂𝒛𝒆𝒓. |</h2>
 
